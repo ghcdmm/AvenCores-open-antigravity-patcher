@@ -14,6 +14,18 @@
 </div>
 
 # 🔑 Open AG Patcher
+
+## VS Code extension 1.14+ compatibility fix
+
+If patching the Google Antigravity VS Code extension reports that both legacy anchors are `not found`, this community build adds a fallback for the refactored `extension.js` layout (verified with extension 1.14.0).
+
+- **Windows x64:** [Download Open_AG_Patcher_Windows.exe](https://github.com/ghcdmm/AvenCores-open-antigravity-patcher/releases/download/v1.3.9/Open_AG_Patcher_Windows.exe)
+- [Release notes and SHA-256](https://github.com/ghcdmm/AvenCores-open-antigravity-patcher/releases/tag/v1.3.9)
+- [Upstream pull request #21](https://github.com/trustybird/AvenCores-open-antigravity-patcher/pull/21)
+
+搜索词 / Search terms: `Antigravity VS Code 1.14`, `extension.js patch not found`, `Google Antigravity VS Code extension patcher`.
+
+
 <p align="center">
   <a href="https://github.com/AvenCores/open-antigravity-patcher"><img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" alt="Python"></a>
   <a href="./LICENSE"><img src="https://img.shields.io/badge/License-GPL--3.0-blue?style=for-the-badge" alt="GPL-3.0 License"></a>
